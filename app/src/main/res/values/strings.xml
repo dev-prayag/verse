@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Verse</string>
+    <string name="tile_standby">Verse Standby</string>
+    <string name="tile_aod">Verse Always-on</string>
+    <string name="lyrics_loading">Generating lyrics…</string>
+    <string name="lyrics_unsynced">Synced lyrics not found</string>
+    <string name="lyrics_missing">No lyrics found for this song</string>
+</resources>
